@@ -67,14 +67,8 @@ Input file (raw): pseudo\_facebook.csvKey signals include demographics, engageme
 *   Exporting cleaned dataset to: preprocessed\_ds.csv
     
 
-1.  HDFS Ingestion (Ambari File View)
-    
 
-**HDFS directory layout:**
-
-/PBDM\_Prj/├── Data/ (contains preprocessed\_ds.csv)├── scripts/ (contains data\_analysis.hql)└── outputs/ (contains query results)
-
-1.  Hive Table Creation + LoadingHive DB and table creation are performed in Hive CLI:
+3.  Hive Table Creation + LoadingHive DB and table creation are performed in Hive CLI:
     
 
 *   Database: bigdata\_prj
@@ -84,7 +78,7 @@ Input file (raw): pseudo\_facebook.csvKey signals include demographics, engageme
 *   Load Path: /PBDM\_Prj/Data/preprocessed\_ds.csv
     
 
-2\. Analytical Querying (Hive / HQL Script) The script data\_analysis.hql computes:
+4. Analytical Querying (Hive / HQL Script) The script data\_analysis.hql computes:
 
 *   Gender and age group distribution
     
