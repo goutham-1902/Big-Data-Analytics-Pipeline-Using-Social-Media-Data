@@ -1,0 +1,13 @@
+=== Decision Tree Confusion Matrix ===
+         Actual
+Predicted     0     1
+        0 19667  3573
+        1  1563  3392
+
+=== Decision Tree Metrics ===
+# A tibble: 3 × 2
+  metric    value
+  <chr>     <dbl>
+1 accuracy  0.818
+2 precision 0.685
+3 recall    0.487

@@ -1,0 +1,27 @@
+=== Logistic Regression Model Summary ===
+
+
+Call:
+glm(formula = logit_formula, family = binomial(), data = train_df)
+
+Coefficients:
+                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)           -9.288e-01  3.001e-02 -30.946  < 2e-16 ***
+age                    2.600e-03  7.107e-04   3.658 0.000255 ***
+gendermale            -1.257e+00  2.197e-02 -57.204  < 2e-16 ***
+devicetie             -5.062e+00  1.657e-01 -30.545  < 2e-16 ***
+deviceweb             -1.314e-01  2.422e-02  -5.426 5.75e-08 ***
+tenure                 2.733e-04  2.641e-05  10.347  < 2e-16 ***
+friend_count           1.987e-03  1.044e-04  19.039  < 2e-16 ***
+friendships_initiated  1.918e-03  1.652e-04  11.609  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 74319  on 65789  degrees of freedom
+Residual deviance: 53685  on 65782  degrees of freedom
+AIC: 53701
+
+Number of Fisher Scoring iterations: 8
+

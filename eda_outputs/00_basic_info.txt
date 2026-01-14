@@ -1,0 +1,62 @@
+=== BASIC INFO ===
+
+File:  /Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/pseudo_facebook.csv 
+Rows: 99003 
+Columns: 15 
+
+=== Column Classes ===
+# A tibble: 15 × 2
+   column                dtype    
+   <chr>                 <chr>    
+ 1 userid                numeric  
+ 2 age                   numeric  
+ 3 dob_day               numeric  
+ 4 dob_year              numeric  
+ 5 dob_month             numeric  
+ 6 gender                character
+ 7 tenure                numeric  
+ 8 friend_count          numeric  
+ 9 friendships_initiated numeric  
+10 likes                 numeric  
+11 likes_received        numeric  
+12 mobile_likes          numeric  
+13 mobile_likes_received numeric  
+14 www_likes             numeric  
+15 www_likes_received    numeric  
+
+=== str(fb_raw) ===
+spc_tbl_ [99,003 × 15] (S3: spec_tbl_df/tbl_df/tbl/data.frame)
+ $ userid               : num [1:99003] 2094382 1192601 2083884 1203168 1733186 ...
+ $ age                  : num [1:99003] 14 14 14 14 14 14 13 13 13 13 ...
+ $ dob_day              : num [1:99003] 19 2 16 25 4 1 14 4 1 2 ...
+ $ dob_year             : num [1:99003] 1999 1999 1999 1999 1999 ...
+ $ dob_month            : num [1:99003] 11 11 11 12 12 12 1 1 1 2 ...
+ $ gender               : chr [1:99003] "male" "female" "male" "female" ...
+ $ tenure               : num [1:99003] 266 6 13 93 82 15 12 0 81 171 ...
+ $ friend_count         : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ friendships_initiated: num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ likes                : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ likes_received       : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ mobile_likes         : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ mobile_likes_received: num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ www_likes            : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ $ www_likes_received   : num [1:99003] 0 0 0 0 0 0 0 0 0 0 ...
+ - attr(*, "spec")=
+  .. cols(
+  ..   userid = col_double(),
+  ..   age = col_double(),
+  ..   dob_day = col_double(),
+  ..   dob_year = col_double(),
+  ..   dob_month = col_double(),
+  ..   gender = col_character(),
+  ..   tenure = col_double(),
+  ..   friend_count = col_double(),
+  ..   friendships_initiated = col_double(),
+  ..   likes = col_double(),
+  ..   likes_received = col_double(),
+  ..   mobile_likes = col_double(),
+  ..   mobile_likes_received = col_double(),
+  ..   www_likes = col_double(),
+  ..   www_likes_received = col_double()
+  .. )
+ - attr(*, "problems")=<externalptr> 
