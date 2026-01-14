@@ -89,7 +89,7 @@ Input file (raw): pseudo\_facebook.csvKey signals include demographics, engageme
 *   Top highly engaged users
     
 
-**Execution command:**hdfs dfs -cat /PBDM\_Prj/scripts/data\_analysis.hql | hive | tee output.txt
+**Execution command:** hdfs dfs -cat /PBDM\_Prj/scripts/data\_analysis.hql | hive | tee output.txt
 
 1.  Visualization & Predictive Modeling (R)
     
