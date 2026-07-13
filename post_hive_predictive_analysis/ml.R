@@ -2,7 +2,7 @@
 # ml.R
 # Predict high_engagement from Facebook features
 # Input: facebook_preprocessed.csv (from Pre_Processing.R)
-# Outputs -> r_outputs/ml
+# Outputs -> PA_outputs/ml
 ############################################################
 
 library(tidyverse)
@@ -15,9 +15,9 @@ library(rpart)
 
 # ---------- 0. Paths -----------------------------------------------
 
-data_path <- "facebook_preprocessed.csv"
+data_path <- file.path(getwd(), "facebook_preprocessed.csv")
 
-out_dir <- "/Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/PA_outputs/ml"
+out_dir <- file.path(getwd(), "PA_outputs", "ml")
 if (!dir.exists(out_dir)) dir.create(out_dir, recursive = TRUE)
 
 # ---------- 1. Load data -------------------------------------------

@@ -10,10 +10,10 @@ library(tidyverse)
 # --------- 0. Paths -------------------------------------------------------
 
 # INPUT: same raw file used in EDA
-input_path  <- "/Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/pseudo_facebook.csv"
+input_path  <- file.path(getwd(), "pseudo_facebook.csv")
 
 # OUTPUT: preprocessed dataset
-output_path <- "facebook_preprocessed.csv"
+output_path <- file.path(getwd(), "facebook_preprocessed.csv")
 
 # --------- 1. Load --------------------------------------------------------
 

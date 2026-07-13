@@ -1,16 +1,16 @@
 ############################################################
 # viz.R
 # Final visualizations for facebook_preprocessed.csv
-# Outputs -> r_outputs/hive_viz
+# Outputs -> PA_outputs/viz
 ############################################################
 
 library(tidyverse)
 
 # ---------- 0. Paths & setup -------------------------------------------
 
-data_path <- "/Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/facebook_preprocessed.csv"
+data_path <- file.path(getwd(), "facebook_preprocessed.csv")
 
-out_dir <- "/Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/PA_outputs/viz"
+out_dir <- file.path(getwd(), "PA_outputs", "viz")
 if (!dir.exists(out_dir)) dir.create(out_dir, recursive = TRUE)
 
 fb <- read_csv(data_path, show_col_types = FALSE)

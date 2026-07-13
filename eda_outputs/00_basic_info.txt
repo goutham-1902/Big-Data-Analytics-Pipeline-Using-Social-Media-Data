@@ -1,6 +1,6 @@
 === BASIC INFO ===
 
-File:  /Users/lunatic/Desktop/workdesk/programming/Big_Data_Lab/prj/pseudo_facebook.csv 
+File:  pseudo_facebook.csv
 Rows: 99003 
 Columns: 15 
 
